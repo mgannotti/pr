@@ -1,0 +1,23 @@
+slug: 'pr'
+title: 'Pull Request Assistant'
+summary: 'Create, inspect, update, review, or merge the pull request for the current branch on GitHub or Azure DevOps.'
+version: '1.0.0'
+public_safe: true
+type: skill
+preview: screenshots/preview.png
+
+author:
+  alias: 'mgann'
+  name: 'Michael Gannotti'
+  role: 'SE'
+  discipline: 'Principal Solution Engineer'
+  segment: 'HLS'
+  ou: 'US HLS STU AI Business Solutions'
+
+roles: ['All']
+purpose: ['productivity', 'automation']
+personas: ['technical']
+outputs: ['markdown']
+requires: ['git', 'github-cli-or-azure-devops-tools']
+tags: ['pull-request', 'github', 'azure-devops', 'git']
+capabilities: ['reads-files', 'shell', 'network-external']
